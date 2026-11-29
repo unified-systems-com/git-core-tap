@@ -34,10 +34,12 @@ DOCUMENT_PATH = Path(__file__).with_name("kernel.grift.json")
 
 
 def _oid(label: str) -> str:
-    """A deterministic sha1 object id for a labelled synthetic object."""
-    return hashlib.sha1(
-        f"git_core.kernel:{label}".encode(), usedforsecurity=False
-    ).hexdigest()
+    """A deterministic sha1 object id for a labelled synthetic object.
+
+    No ``usedforsecurity=False``: SHA-1 is FIPS-approved as a hash, so it resolves inside the FIPS
+    provider, and TAP 0.6.0 inventories every explicit opt-out (req-fips-optout-inventory) as one
+    needing a recorded waiver. Leaving the flag off keeps ``[fips] status = "compatible"`` true."""
+    return hashlib.sha1(f"git_core.kernel:{label}".encode()).hexdigest()
 
 
 #: The three commits, oldest first, and the annotated tag's tag object.
@@ -200,17 +202,17 @@ def build_document() -> dict[str, Any]:
 
     batch_id = uuid5(GIT_CORE_NAMESPACE, f"batch:kernel-fixture:{VERSION}")
     return {
-        # Format "1" (tap v0.4.9, req-grift-header-versions): the header core's restamp_grift wrote over
-        # the format "0" document — the spine and every type it carries at 1, which is how a "0"
-        # document was always read. Stated literally so the emitter still imports nothing from core.
+        # Format "1" (tap v0.4.9, req-grift-header-versions). Spine and batch stand at 2, the record floors
+        # TAP 0.6.0 reads (its 1->2 links were no-ops on envelopes); git_core's own types stay at 1.
+        # Stated literally so the emitter still imports nothing from core.
         "metadata": {
             "grift_version": "1",
-            "spine_version": 1,
+            "spine_version": 2,
             "type_versions": {
                 "DECLARES_REF__git_core": 1,
                 "RESOLVES_COMMIT__git_core": 1,
                 "STORES_COMMIT__git_core": 1,
-                "batch": 1,
+                "batch": 2,
                 "git_core__git_commit": 1,
                 "git_core__git_ref": 1,
                 "git_core__git_repository": 1,
