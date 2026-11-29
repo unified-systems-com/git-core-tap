@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.1.4" # x-release-please-version
+plugin_version = "0.2.0" # x-release-please-version
 requires_tap = ">=0.6.0"  # 0001_baseline depends on tap_grid 0001_baseline (core v0.6.0: the migration reset)
 slug = "git_core"
 name = "Git Core"
@@ -26,7 +26,7 @@ STORES_COMMIT__git_core = "edges/STORES_COMMIT.edge.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "36338650f238cf641ee8217f47848fd6fdc1a53d8c7e314fafa01fe5b349f1a2"
+sha256 = "8b261fcb64c647404fbffb9840f0322448b2952ee66379e5b34ef3692e0aabec"
 
 [grift]
 dimension = "grift/dimension.grift.json"

@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.2.0](https://github.com/unified-systems-com/git-core-tap/compare/v0.1.4...v0.2.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* needs TAP >= 0.6.0; a database holding the pre-reset git_core chain must be reloaded.
+
+### Features
+
+* reset to one 0001_baseline at the TAP 0.6.0 floor ([07fd8d6](https://github.com/unified-systems-com/git-core-tap/commit/07fd8d68f851be3975c15341a0da3de7ec35d5d3))
+
+
+### Bug Fixes
+
+* mint the kernel fixture's synthetic ids from SHA-256, and keep migrations out of Sonar's duplication gate ([b44c593](https://github.com/unified-systems-com/git-core-tap/commit/b44c5932fd8655fe4b7c7e5ad672066183b7ac2e))
+
 ## [0.1.4](https://github.com/unified-systems-com/git-core-tap/compare/v0.1.3...v0.1.4) (2026-11-25)
 
 
