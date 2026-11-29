@@ -1,12 +1,12 @@
 {
   "metadata": {
     "grift_version": "1",
-    "spine_version": 1,
+    "spine_version": 2,
     "type_versions": {
       "DECLARES_REF__git_core": 1,
       "RESOLVES_COMMIT__git_core": 1,
       "STORES_COMMIT__git_core": 1,
-      "batch": 1,
+      "batch": 2,
       "git_core__git_commit": 1,
       "git_core__git_ref": 1,
       "git_core__git_repository": 1
@@ -44,14 +44,14 @@
         },
         {
           "entity": {
-            "entity_id": "6ef478fd-e67a-528a-8875-b6a2868f71a4",
+            "entity_id": "a9e0d1c9-e1df-583c-9c36-3a383202daa8",
             "entity_type": "git_core__git_commit",
-            "name": "dd961af1574a",
+            "name": "3c2e3e62ee70",
             "dimensions": {}
           },
           "node": {
             "hash_algorithm": "sha1",
-            "oid": "dd961af1574a7d6a7f9340ca64854873943bae09",
+            "oid": "3c2e3e62ee70367407d51bc6c8dec2b7c0eb89c6",
             "authored_date": "2026-01-01T09:00:00Z",
             "committed_date": "2026-01-01T09:00:00Z",
             "author_name": "Ada Kernel",
@@ -62,14 +62,14 @@
         },
         {
           "entity": {
-            "entity_id": "98022eb1-0fe5-5135-bca8-8681db9d07f5",
+            "entity_id": "ba68798f-fb47-5afa-9251-47d7fb24003f",
             "entity_type": "git_core__git_commit",
-            "name": "2b8e07efb9f6",
+            "name": "bf683539a756",
             "dimensions": {}
           },
           "node": {
             "hash_algorithm": "sha1",
-            "oid": "2b8e07efb9f666c30eff95c93762bbd8af01dca2",
+            "oid": "bf683539a756d0d17ffebfbe3c228982ef7bd9df",
             "authored_date": "2026-01-02T09:00:00Z",
             "committed_date": "2026-01-02T09:00:00Z",
             "author_name": "Ada Kernel",
@@ -80,14 +80,14 @@
         },
         {
           "entity": {
-            "entity_id": "2de4f80d-b2e2-51b5-81e9-3f118585055c",
+            "entity_id": "8e85158f-aefc-5081-a736-2b62e9f38002",
             "entity_type": "git_core__git_commit",
-            "name": "89907f0f4a27",
+            "name": "755f9ba8ea55",
             "dimensions": {}
           },
           "node": {
             "hash_algorithm": "sha1",
-            "oid": "89907f0f4a2734da19e517934b637b7640140e5c",
+            "oid": "755f9ba8ea55b16061568f9854932208eaeb1853",
             "authored_date": "2026-01-03T09:00:00Z",
             "committed_date": "2026-01-03T09:00:00Z",
             "author_name": "Bo Kernel",
@@ -107,7 +107,7 @@
             "ref": "refs/heads/main",
             "ref_type": "branch",
             "name": "main",
-            "head_sha": "89907f0f4a2734da19e517934b637b7640140e5c",
+            "head_sha": "755f9ba8ea55b16061568f9854932208eaeb1853",
             "target_sha": "",
             "target_type": "",
             "is_default": true
@@ -124,7 +124,7 @@
             "ref": "refs/tags/v1",
             "ref_type": "tag",
             "name": "v1",
-            "head_sha": "2b8e07efb9f666c30eff95c93762bbd8af01dca2",
+            "head_sha": "bf683539a756d0d17ffebfbe3c228982ef7bd9df",
             "target_sha": "",
             "target_type": "",
             "is_default": false
@@ -141,8 +141,8 @@
             "ref": "refs/tags/v2",
             "ref_type": "tag",
             "name": "v2",
-            "head_sha": "89907f0f4a2734da19e517934b637b7640140e5c",
-            "target_sha": "a45ea0e0d88bf1c7095719c199327aa5167c92e9",
+            "head_sha": "755f9ba8ea55b16061568f9854932208eaeb1853",
+            "target_sha": "d73d5696e46fe834d1a3a38ddbec9a486c78de08",
             "target_type": "tag",
             "is_default": false
           }
@@ -151,42 +151,42 @@
       "edges": [
         {
           "entity": {
-            "entity_id": "16e9a27d-4ea4-57b9-97c7-9d92d5c61466",
+            "entity_id": "e92fd865-0724-5580-a9c3-d804ae8c1d92",
             "entity_type": "edge",
-            "name": "kernel STORES_COMMIT dd961af1574a",
+            "name": "kernel STORES_COMMIT 3c2e3e62ee70",
             "dimensions": {}
           },
           "edge": {
             "from_entity_id": "dede75d6-4ecf-56bc-acb7-4d82fa1f234f",
-            "to_entity_id": "6ef478fd-e67a-528a-8875-b6a2868f71a4",
+            "to_entity_id": "a9e0d1c9-e1df-583c-9c36-3a383202daa8",
             "edge_type": "STORES_COMMIT__git_core",
             "properties": {}
           }
         },
         {
           "entity": {
-            "entity_id": "eda4cc80-1d6c-5241-891e-f964a6579689",
+            "entity_id": "bdc0803a-0d09-5f3d-83ec-539772aa6a86",
             "entity_type": "edge",
-            "name": "kernel STORES_COMMIT 2b8e07efb9f6",
+            "name": "kernel STORES_COMMIT bf683539a756",
             "dimensions": {}
           },
           "edge": {
             "from_entity_id": "dede75d6-4ecf-56bc-acb7-4d82fa1f234f",
-            "to_entity_id": "98022eb1-0fe5-5135-bca8-8681db9d07f5",
+            "to_entity_id": "ba68798f-fb47-5afa-9251-47d7fb24003f",
             "edge_type": "STORES_COMMIT__git_core",
             "properties": {}
           }
         },
         {
           "entity": {
-            "entity_id": "00354110-32f9-5d88-a674-b3b2d609d3bf",
+            "entity_id": "6a0b18fc-6184-5dc8-b9c2-b53d11b73391",
             "entity_type": "edge",
-            "name": "kernel STORES_COMMIT 89907f0f4a27",
+            "name": "kernel STORES_COMMIT 755f9ba8ea55",
             "dimensions": {}
           },
           "edge": {
             "from_entity_id": "dede75d6-4ecf-56bc-acb7-4d82fa1f234f",
-            "to_entity_id": "2de4f80d-b2e2-51b5-81e9-3f118585055c",
+            "to_entity_id": "8e85158f-aefc-5081-a736-2b62e9f38002",
             "edge_type": "STORES_COMMIT__git_core",
             "properties": {}
           }
@@ -207,14 +207,14 @@
         },
         {
           "entity": {
-            "entity_id": "a14cd2f3-490c-5664-9c64-1dd1f0877089",
+            "entity_id": "45a4c5da-73cc-5069-ab4b-46de8392a89e",
             "entity_type": "edge",
-            "name": "refs/heads/main RESOLVES_COMMIT 89907f0f4a27",
+            "name": "refs/heads/main RESOLVES_COMMIT 755f9ba8ea55",
             "dimensions": {}
           },
           "edge": {
             "from_entity_id": "c4001c37-4ae0-57ed-8bca-6f1515265fb8",
-            "to_entity_id": "2de4f80d-b2e2-51b5-81e9-3f118585055c",
+            "to_entity_id": "8e85158f-aefc-5081-a736-2b62e9f38002",
             "edge_type": "RESOLVES_COMMIT__git_core",
             "properties": {}
           }
@@ -235,14 +235,14 @@
         },
         {
           "entity": {
-            "entity_id": "f6c543cf-f0c6-58e0-a184-e0c52a7b66b2",
+            "entity_id": "5c093bcf-65ad-5d04-8842-cb674af46a81",
             "entity_type": "edge",
-            "name": "refs/tags/v1 RESOLVES_COMMIT 2b8e07efb9f6",
+            "name": "refs/tags/v1 RESOLVES_COMMIT bf683539a756",
             "dimensions": {}
           },
           "edge": {
             "from_entity_id": "78514ddd-540a-50e9-835c-748bab7e4c8a",
-            "to_entity_id": "98022eb1-0fe5-5135-bca8-8681db9d07f5",
+            "to_entity_id": "ba68798f-fb47-5afa-9251-47d7fb24003f",
             "edge_type": "RESOLVES_COMMIT__git_core",
             "properties": {}
           }
@@ -263,14 +263,14 @@
         },
         {
           "entity": {
-            "entity_id": "802af9d7-7c5c-58a5-8bc1-2d2692af8218",
+            "entity_id": "bf7cf6bb-e8e3-5c5e-b2cd-fc8f34adb815",
             "entity_type": "edge",
-            "name": "refs/tags/v2 RESOLVES_COMMIT 89907f0f4a27",
+            "name": "refs/tags/v2 RESOLVES_COMMIT 755f9ba8ea55",
             "dimensions": {}
           },
           "edge": {
             "from_entity_id": "b5f2595d-2c80-5b3c-8ea5-c94eae296cfe",
-            "to_entity_id": "2de4f80d-b2e2-51b5-81e9-3f118585055c",
+            "to_entity_id": "8e85158f-aefc-5081-a736-2b62e9f38002",
             "edge_type": "RESOLVES_COMMIT__git_core",
             "properties": {}
           }
