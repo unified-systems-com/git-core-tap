@@ -34,12 +34,13 @@ DOCUMENT_PATH = Path(__file__).with_name("kernel.grift.json")
 
 
 def _oid(label: str) -> str:
-    """A deterministic sha1 object id for a labelled synthetic object.
+    """A deterministic 40-hex object id (the shape of a SHA-1 Git object id) for a labelled synthetic object.
 
-    No ``usedforsecurity=False``: SHA-1 is FIPS-approved as a hash, so it resolves inside the FIPS
-    provider, and TAP 0.6.0 inventories every explicit opt-out (req-fips-optout-inventory) as one
-    needing a recorded waiver. Leaving the flag off keeps ``[fips] status = "compatible"`` true."""
-    return hashlib.sha1(f"git_core.kernel:{label}".encode()).hexdigest()
+    The ids are synthetic, so they are taken from SHA-256 cut to 40 hex characters rather than from SHA-1.
+    SHA-1 needed ``usedforsecurity=False`` to keep Bandit and Sonar quiet, and TAP 0.6.0 inventories every
+    such explicit FIPS opt-out (req-fips-optout-inventory), which made ``[fips] status = "compatible"``
+    false. SHA-256 needs no opt-out and trips no scanner."""
+    return hashlib.sha256(f"git_core.kernel:{label}".encode()).hexdigest()[:40]
 
 
 #: The three commits, oldest first, and the annotated tag's tag object.
