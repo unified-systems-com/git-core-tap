@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/unified-systems-com/git-core-tap/compare/v0.2.0...v0.2.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/git-core-tap/issues/1760)) ([d3b5755](https://github.com/unified-systems-com/git-core-tap/commit/d3b5755dc3e5e131397de6f818b4fa2874c2023f))
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/git-core-tap/issues/1760)) ([ed5ce8f](https://github.com/unified-systems-com/git-core-tap/commit/ed5ce8f7c664c912cf12c8272f1890361c1f14c7))
+
 ## [0.2.0](https://github.com/unified-systems-com/git-core-tap/compare/v0.1.4...v0.2.0) (2026-11-29)
 
 
