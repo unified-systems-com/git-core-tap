@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.2.1" # x-release-please-version
-requires_tap = ">=0.7.1"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); 0001_baseline still depends on tap_grid 0001_baseline (core v0.6.0: the migration reset)
+requires_tap = ">=0.9.0"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); 0001_baseline still depends on tap_grid 0001_baseline (core v0.6.0: the migration reset)
 slug = "git_core"
 name = "Git Core"
 description = "The neutral Git vocabulary — repositories, refs and commits with identities any source can mint; forges observe it, never own it."
