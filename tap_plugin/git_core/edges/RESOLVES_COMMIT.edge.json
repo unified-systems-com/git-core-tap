@@ -8,5 +8,7 @@
   "targets": [
     "git_core__git_commit"
   ],
-  "default_dimensions": {}
+  "default_dimensions": {},
+  "at_most_one_live_per_source": false
 }
+
