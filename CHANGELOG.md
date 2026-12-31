@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.0](https://github.com/unified-systems-com/git-core-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires tap 0.10; tap 0.9 and earlier are no longer supported.
+
+### Bug Fixes
+
+* run on tap 0.10 ([c788b68](https://github.com/unified-systems-com/git-core-tap/commit/c788b68f9a7ad054af199e8c25cdfec0cb7de5ed))
+
 ## [0.2.1](https://github.com/unified-systems-com/git-core-tap/compare/v0.2.0...v0.2.1) (2026-12-07)
 
 
