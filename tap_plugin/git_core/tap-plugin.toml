@@ -26,7 +26,7 @@ STORES_COMMIT__git_core = "edges/STORES_COMMIT.edge.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "3f9ca508c6e3fa1ff8b4c5168a2185d0fc54d153eae28f7745d5fc3f8e93264f"
+sha256 = "da820731e98c4900c2f0bca158e4777fc126e278767bf7954744eb821ea5d2aa"
 
 [grift]
 dimension = "grift/dimension.grift.json"
