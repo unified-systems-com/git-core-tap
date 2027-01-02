@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/unified-systems-com/git-core-tap/compare/v0.3.0...v0.3.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* require tap 0.10.0 ([8580e24](https://github.com/unified-systems-com/git-core-tap/commit/8580e24df94e95eeffa1e957412f671d2b41c001))
+* require tap 0.10.0 ([c8a8355](https://github.com/unified-systems-com/git-core-tap/commit/c8a8355efe31925390864188860c45a483560f01))
+
 ## [0.3.0](https://github.com/unified-systems-com/git-core-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
 
 
